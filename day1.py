@@ -1,5 +1,7 @@
-name = "Pinank" 
-goal = "AI Agent Engineer"
-print(f"Today, {name}, you begin becoming a {goal}")
-print(f"Day 1 of 120. Let's Go");
-git --version
+current_role = "Business Central Functional Consultant"
+target_role = "AI Agent Engineer"
+days_remaining = 119
+
+print(f"Current role: {current_role}")
+print(f"Target role: {target_role}")
+print(f"{days_remaining} days remaining.")
